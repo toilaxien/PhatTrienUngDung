@@ -1,21 +1,27 @@
 🏨 Lux Hotel Management System
 
-Lux là ứng dụng quản lý khách sạn hỗ trợ toàn bộ quy trình vận hành từ đặt phòng đến thanh toán một cách nhanh chóng và chính xác.
+Lux is a desktop-based hotel management system designed to streamline hotel operations and improve service efficiency through an integrated and user-friendly platform. The application simulates real-world hotel business processes, enabling staff to manage reservations, customer information, room services, and billing operations accurately and efficiently.
 
-🔹 Chức năng chính
+🔹 Core Features
 
-Quản lý đặt phòng: Đặt phòng, đổi phòng, trả phòng, hủy đơn
+- Room Booking Management:
+  Supports room reservation, room changes, check-in, check-out, and booking cancellation processes.
 
-Lập và quản lý hóa đơn
+- Invoice and Payment Management:
+  Automatically generates invoices, calculates service fees and additional charges, and manages customer payments.
 
-Thêm và quản lý thông tin khách hàng
+- Customer Management:
+  Stores and updates customer information, booking history, and contact details for efficient service handling.
 
-Tìm kiếm hóa đơn
+- Invoice Search and Tracking:
+  Provides quick invoice lookup and transaction tracking for easier management and reporting.
 
-Tạo tài khoản nhân viên
+- Employee Account Management:
+  Creates and manages employee accounts with authentication and role-based access support.
 
-Đặt và quản lý dịch vụ
+- Service Management:
+  Allows customers to order hotel services and enables staff to manage service requests and billing.
 
-🎯 Mục tiêu
+🎯 Objective
 
-Xây dựng hệ thống mô phỏng nghiệp vụ khách sạn thực tế, tối ưu quy trình xử lý và nâng cao hiệu quả quản lý.
+The project aims to develop a comprehensive hotel management system that reflects real-world hotel operations. The system focuses on optimizing reservation workflows, improving operational efficiency, reducing manual processing, and enhancing the overall customer experience through digital management solutions.
